@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sonic Wave | Audio & Music Services</title>
+    <style>
+        /* Base Reset & Styling */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #0d0d11;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+        /* Hero Section */
+        .hero {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 100px 20px;
+            background: linear-gradient(135deg, #181824 0%, #0d0d11 100%);
+            border-bottom: 1px solid #222;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            background: linear-gradient(45deg, #1db954, #00d2ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: #aaa;
+            max-width: 600px;
+        }
+
+        /* Services Grid Container */
+        .services-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 80px 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 50px;
+            letter-spacing: 1px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        /* Service Cards */
+        .card {
+            background-color: #161622;
+            border: 1px solid #2a2a3a;
+            border-radius: 12px;
+            padding: 30px;
+            text-align: center;
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            border-color: #1db954;
+        }
+
+        .card-icon {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+            color: #fff;
+        }
+
+        .card p {
+            color: #aaa;
+            font-size: 0.95rem;
+            margin-bottom: 20px;
+        }
+
+        .price {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #1db954;
+            margin-bottom: 20px;
+        }
+
+        /* Contact Button */
+        .cta-btn {
+            display: inline-block;
+            background-color: #1db954;
+            color: #fff;
+            text-decoration: none;
+            padding: 12px 30px;
+            border-radius: 25px;
+            font-weight: bold;
+            transition: background 0.2s ease;
+        }
+
+        .cta-btn:hover {
+            background-color: #1aa34a;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: #555;
+            font-size: 0.85rem;
+            border-top: 1px solid #1c1c28;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Hero Introduction -->
+    <header class="hero">
+        <h1>Sonic Wave Studios</h1>
+        <p>Professional audio production, tracking, and post-production tailored directly to your sound.</p>
+    </header>
+
+    <!-- Services Catalog -->
+    <main class="services-container">
+        <h2 class="section-title">Our Services</h2>
+        
+        <div class="grid">
+            <!-- Service 1 -->
+            <div class="card">
+                <div class="card-icon">🎛️</div>
+                <h3>Mixing & Mastering</h3>
+                <p>Industry-standard leveling, vocal tuning, EQ, and dynamic control to make your tracks radio-ready.</p>
+                <div class="price">$150 / Track</div>
+                <a href="mailto:your-email@://example.com: Mixing Services" class="cta-btn">Book Now</a>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="card">
+                <div class="card-icon">🎸</div>
+                <h3>Custom Beat Production</h3>
+                <p>Exclusive instrumentals tailored to your genre, complete with full track stems and commercial rights.</p>
+                <div class="price">$300 / Beat</div>
+                <a href="mailto:your-email@://example.com: Custom Production" class="cta-btn">Order Custom</a>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="card">
+                <div class="card-icon">🎙️</div>
+                <h3>Vocal Editing</h3>
+                <p>Precise pitch correction using Melodyne, timing adjustments, breath removal, and alignment tuning.</p>
+                <div class="price">$50 / Song</div>
+                <a href="mailto:your-email@://example.com: Vocal Editing" class="cta-btn">Get Started</a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer Copyright -->
+    <footer>
+        <p>&copy; 2026 Sonic Wave Studios. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
